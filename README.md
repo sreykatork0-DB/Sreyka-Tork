@@ -26,3 +26,4 @@
 - Notebook LM : Studying and exploring information from my own uploaded sources
 - Gemini : Ai assistant for my research and comparing Ai answer 
 - Chatgpt : Understanding difficult concepts, brainstorming.
++ Contact Me : https://www.linkedin.com/in/sreyka-tork-794558458?utm_source=share_via&utm_content=profile&utm_medium=member_android
