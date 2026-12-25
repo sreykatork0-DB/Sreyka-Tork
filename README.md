@@ -21,3 +21,8 @@
 - Bias and fairness in AI
 - Privacy and data concerns
 - Responsible use of AI
++ Tools I use for study: 
+- Zotero : managing references, and creating citations
+- Notebook LM : Studying and exploring information from my own uploaded sources
+- Gemini : Ai assistant for my research and comparing Ai answer 
+- Chatgpt : Understanding difficult concepts, brainstorming.
